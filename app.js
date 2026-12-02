@@ -221,7 +221,9 @@ function createMosaic() {
         vid.playsInline = true;
         vid.autoplay = true;
         vid.setAttribute('playsinline', '');
+        vid.setAttribute('webkit-playsinline', '');
         vid.setAttribute('muted', '');
+        vid.setAttribute('autoplay', '');
         vid.preload = 'metadata';
         // Start at random time to create variety
         vid.addEventListener('loadedmetadata', () => {
@@ -245,6 +247,7 @@ function createVaultCards() {
         previewVid.loop = true;
         previewVid.playsInline = true;
         previewVid.setAttribute('playsinline', '');
+        previewVid.setAttribute('webkit-playsinline', '');
         previewVid.setAttribute('muted', '');
         previewVid.preload = 'metadata';
 
@@ -348,10 +351,8 @@ function openReelViewer(categoryIndex) {
     reelViewer.classList.add('active');
     document.body.classList.add('no-scroll');
 
-    // Play first video
-    setTimeout(() => {
-        playVideoAtIndex(0);
-    }, 100);
+    // Play first video — must stay synchronous on iOS (no setTimeout)
+    playVideoAtIndex(0);
 }
 
 function closeReelViewer() {
@@ -385,6 +386,8 @@ function buildReelSlides(videos) {
         vid.loop = true;
         vid.playsInline = true;
         vid.setAttribute('playsinline', '');
+        vid.setAttribute('webkit-playsinline', '');
+        vid.setAttribute('muted', '');
         vid.preload = 'metadata';
         vid.dataset.index = i;
 
@@ -506,6 +509,11 @@ reelMute.addEventListener('click', () => {
     // Update current video
     reelVideos.forEach(v => {
         v.muted = isMuted;
+        if (isMuted) {
+            v.setAttribute('muted', '');
+        } else {
+            v.removeAttribute('muted');
+        }
     });
 });
 
@@ -565,10 +573,8 @@ function switchCategory(newIndex) {
     // Scroll to top
     reelSnap.scrollTop = 0;
 
-    // Play first
-    setTimeout(() => {
-        playVideoAtIndex(0);
-    }, 150);
+    // Play first — synchronous to preserve iOS gesture chain
+    playVideoAtIndex(0);
 }
 
 // ===== EVENT LISTENERS =====
