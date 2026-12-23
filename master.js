@@ -13,7 +13,7 @@
    any failed network requests.
    ============================================================ */
 const TRACKING_CONFIG = {
-    ga4MeasurementId: 'GTM-K86G76LS', // e.g. 'G-XXXXXXXXXX'
+    ga4MeasurementId: 'G-DRQGMPB5KT', // e.g. 'G-XXXXXXXXXX'
     metaPixelId: '947536761687593'       // e.g. '123456789012345'
 };
 
