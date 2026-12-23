@@ -3,542 +3,1535 @@
 
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Postify Studio — Social Media & Business Growth Agency</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Postify Marketing — Social Media &amp; Growth Marketing Agency</title>
     <meta name="description"
-        content="Postify Studio is a results-driven social media marketing agency in Ahmedabad. 1000+ reels, 25+ businesses, 500M+ views. Explore our creative portfolio.">
-    <meta name="theme-color" content="#050507">
+        content="Postify Marketing helps local brands in Ahmedabad and across India turn low-reach social pages into high-visibility, inquiry-driving marketing engines.">
+    <meta name="theme-color" content="#F7F5F0">
+    <!-- Open Graph / WhatsApp Link Preview Tags -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://postifymarketing.in/">
+    <meta property="og:site_name" content="Postify Marketing">
+    <meta property="og:title" content="Postify Marketing — Real Social Media Growth for Local Brands">
+    <meta property="og:description"
+        content="Before &amp; after client results, scroll-stopping reels, and transparent marketing plans. Trusted by 45+ growing businesses across Ahmedabad &amp; India.">
+    <meta property="og:image" content="https://postifymarketing.in/og-preview.jpg">
+    <meta property="og:image:secure_url" content="https://postifymarketing.in/og-preview.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Postify Marketing — Social Media &amp; Growth Marketing Agency">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Postify Marketing — Real Social Media Growth for Local Brands">
+    <meta name="twitter:description"
+        content="Before &amp; after client results, scroll-stopping reels, and transparent marketing plans for ambitious businesses.">
+    <meta name="twitter:image" content="https://postifymarketing.in/og-preview.jpg">
     <link rel="icon" type="image/png" href="postify-logo.png">
+
+    <!-- Local SEO Structured Data (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Postify Marketing",
+        "description": "Social media marketing, viral reels production, graphic design, and paid ads agency helping local brands grow real visibility and customer inquiries.",
+        "url": "https://postifymarketing.in/",
+        "logo": "https://postifymarketing.in/postify-logo.png",
+        "image": "https://postifymarketing.in/og-preview.jpg",
+        "telephone": "+91-97249-70993",
+        "email": "info@postifymarketing.in",
+        "priceRange": "₹3,000 - ₹12,000 / month",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "315, Rhythm Plaza, Amar Jawan Circle, Nikol",
+            "addressLocality": "Ahmedabad",
+            "addressRegion": "Gujarat",
+            "postalCode": "382350",
+            "addressCountry": "IN"
+        },
+        "areaServed": [
+            { "@type": "City", "name": "Ahmedabad" },
+            { "@type": "Country", "name": "India" }
+        ],
+        "openingHoursSpecification": [
+            {
+                "@type": "OpeningHoursSpecification",
+                "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                "opens": "10:00",
+                "closes": "19:00"
+            }
+        ],
+        "sameAs": [
+            "https://instagram.com/postify.studioo"
+        ]
+    }
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800;900&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Space+Mono:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
     <link rel="stylesheet" href="master.css">
 </head>
 
 <body>
+    <!-- ===== TOP READING PROGRESS BAR ===== -->
+    <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-    <!-- ===== LOADING SCREEN ===== -->
-    <div class="loader" id="loader">
+    <!-- ===== LOADER CURTAIN ===== -->
+    <div class="loader" id="loader" aria-hidden="true">
         <div class="loader-inner">
-            <div class="loader-logo">
-                <img src="postify-logo.png" alt="Postify" class="loader-logo-img">
-                <span class="loader-text">POSTIFY STUDIO</span>
+            <div class="loader-brand">
+                <img src="postify-logo.png" alt="Postify Marketing" class="loader-logo">
+                <div class="loader-wordmark">
+                    <span class="loader-name">POSTIFY</span>
+                    <span class="loader-sub">MARKETING</span>
+                </div>
             </div>
-            <div class="loader-bar">
-                <div class="loader-bar-fill" id="loaderFill"></div>
+            <div class="loader-track">
+                <div class="loader-fill" id="loaderFill"></div>
             </div>
-            <p class="loader-tagline">Loading creative vault...</p>
+            <p class="loader-caption">Turning attention into real customers</p>
         </div>
     </div>
 
-    <!-- ===== NAVBAR ===== -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <a href="#" class="nav-brand">
-                <img src="postify-logo.png" alt="Postify Studio">
-                <span>POSTIFY STUDIO</span>
+    <!-- ===== FLOATING NAVBAR ===== -->
+    <header class="navbar" id="navbar">
+        <div class="nav-shell">
+            <a href="#hero" class="nav-brand" aria-label="Postify Marketing Home">
+                <img src="postify-logo.png" alt="Postify Marketing logo">
+                <span class="nav-brand-text">
+                    <strong>Postify</strong>
+                    <span>Marketing</span>
+                </span>
             </a>
-            <ul class="nav-links" id="navLinks">
-                <li><a href="#portfolio">Our Work</a></li>
-                <li><a href="#testimonials">Clients</a></li>
-                <li><a href="#pricing">Pricing</a></li>
-                <li><a href="#faq">FAQ</a></li>
-                <li><a href="#contact" class="nav-cta-btn">Get Started</a></li>
-            </ul>
-            <div class="nav-hamburger" id="navHamburger">
-                <span></span><span></span><span></span>
+
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links" id="navLinks">
+                    <!-- Uncomment when #results and #team sections are live -->
+                    <!-- <li><a href="#results">Results</a></li> -->
+                    <li><a href="#services">What We Fix</a></li>
+                    <li><a href="#process">Process</a></li>
+                    <!-- <li><a href="#team">Team</a></li> -->
+                    <li><a href="#testimonials">Reviews</a></li>
+                    <li><a href="#pricing">Pricing</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li class="nav-mobile-cta"><a href="#contact" class="btn btn-coral btn-sm">Get Started</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I%27d%20like%20to%20discuss%20growing%20my%20brand."
+                    class="btn btn-ink btn-sm nav-desktop-cta" target="_blank" rel="noopener" data-track="whatsapp"
+                    data-track-label="navbar_cta">
+                    Get Started <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="nav-hamburger" id="navHamburger" aria-label="Toggle menu" aria-expanded="false"
+                    aria-controls="navLinks">
+                    <span></span>
+                    <span></span>
+                </button>
             </div>
         </div>
-    </nav>
+    </header>
 
-    <!-- ===== HERO ===== -->
-    <section class="hero" id="hero">
-        <!-- Hero Ambient Reel Montage Background -->
-        <div class="hero-montage" aria-hidden="true">
-            <div class="montage-track">
-                <div class="montage-column col-up">
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Cinematic.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/travel2.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/cinematic4.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Cinematic.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                </div>
-                <div class="montage-column col-down">
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Travel.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Cinematic2.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/travel3.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Travel.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                </div>
-                <div class="montage-column col-up col-desktop">
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/cinematic5.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/travel5.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/Cinematic3.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/cinematic5.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                </div>
-                <div class="montage-column col-down col-desktop">
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/AI.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/travel7.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/cinematic6.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                    <div class="montage-item"><video
-                            src="https://github.com/postifystudio1008/postify/releases/download/v1.0-media/AI.mp4"
-                            autoplay loop muted playsinline webkit-playsinline preload="metadata"></video></div>
-                </div>
-            </div>
-            <div class="hero-montage-overlay"></div>
-        </div>
-        <div class="hero-glow"></div>
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-badge reveal">
-                    <span class="dot"></span> Social Media & Business Growth
-                </div>
-                <h1 class="reveal reveal-d1">
-                    We Build <span class="outline">Brands</span><br>
-                    That <span class="highlight">Dominate.</span>
-                </h1>
-                <p class="hero-desc reveal reveal-d2">
-                    Strategy, premium viral reels, and business growth engineering that turns local Ahmedabad businesses
-                    into market leaders.
-                </p>
-                <div class="hero-ctas reveal reveal-d3">
-                    <a href="#portfolio" class="btn-glow">View Our Work <i class="fa-solid fa-arrow-right"></i></a>
-                    <a href="#pricing" class="btn-ghost">See Packages</a>
-                </div>
-            </div>
-            <!-- Floating stat cards with live tilt -->
-            <div class="hero-cards reveal reveal-d2">
-                <div class="hv-card hv-card-1">
-                    <div class="hv-icon"><i class="fa-solid fa-indian-rupee-sign"></i></div>
-                    <div class="hv-value">₹75L+</div>
-                    <div class="hv-label">Sales Generates every month</div>
-                </div>
-                <div class="hv-card hv-card-2">
-                    <div class="hv-icon"><i class="fa-solid fa-bolt"></i></div>
-                    <div class="hv-value">500M+</div>
-                    <div class="hv-label">Reel Views</div>
-                </div>
-            </div>
-        </div>
-    </section>
+    <main>
+        <!-- ===== HERO SECTION ===== -->
+        <section class="hero" id="hero">
+            <div class="hero-grid-bg" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-coral" aria-hidden="true"></div>
+            <div class="hero-orb hero-orb-cobalt" aria-hidden="true"></div>
 
-    <!-- ===== PORTFOLIO / THE VAULT ===== -->
-    <section class="vault-section" id="portfolio">
-        <div class="container">
-            <div class="reveal" style="text-align:center;">
-                <div class="section-tag"><i class="fa-solid fa-film"></i> Our Creative Work</div>
-                <h2 class="section-heading">The Creative <span class="text-lime">Vault.</span></h2>
-                <p class="section-sub center">Tap any category to dive into our curated reel collection. 75+ reels
-                    across 10 categories.</p>
-            </div>
-            <div class="vault-grid" id="vaultGrid">
-                <!-- Cards injected by JS -->
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== TESTIMONIALS — Globe ===== -->
-    <section id="testimonials" class="globe-section">
-        <div class="container">
-            <div class="reveal" style="text-align:center; margin-bottom:8px;">
-                <div class="section-tag"><i class="fa-solid fa-quote-left"></i> Client Stories</div>
-                <h2 class="section-heading">Words from <span class="text-lime">Real Clients.</span></h2>
-                <p class="section-sub center">We let our clients do the talking. Here's what they have to say about
-                    working with Postify.</p>
-            </div>
-        </div>
-        <div class="globe-container" id="globeContainer">
-            <div class="globe-center-orb"></div>
-            <div class="globe-ring"></div>
-            <div class="globe-ring globe-ring-2"></div>
-            <div class="globe-world" id="globeWorld"></div>
-        </div>
-        <p class="globe-hint">
-            <i class="fa-solid fa-hand-pointer"></i>
-            <span class="desktop-hint">Hover to pause · Click to read full review</span>
-            <span class="mobile-hint">Drag to spin · Tap to read</span>
-        </p>
-    </section>
-
-    <!-- Globe Modal -->
-    <div class="globe-modal-overlay" id="globeModal">
-        <div class="globe-modal-card" id="globeModalContent">
-            <button class="globe-modal-close" id="globeModalClose"><i class="fa-solid fa-xmark"></i></button>
-        </div>
-    </div>
-
-    <!-- ===== PROCESS ===== -->
-    <section class="process-section" id="process">
-        <div class="container">
-            <div class="reveal" style="text-align:center;">
-                <div class="section-tag"><i class="fa-solid fa-diagram-project"></i> How We Work</div>
-                <h2 class="section-heading">Our Proven <span class="text-lime">4-Step Process.</span></h2>
-                <p class="section-sub center">A systematic approach that turns struggling brands into market leaders.
-                </p>
-            </div>
-            <div class="process-grid">
-                <div class="process-step reveal reveal-d1">
-                    <div class="step-num">01</div>
-                    <h3>Discovery</h3>
-                    <p>We study your business, competitors, and market to find your unique strengths and untapped
-                        opportunities.</p>
-                </div>
-                <div class="process-step reveal reveal-d2">
-                    <div class="step-num">02</div>
-                    <h3>Strategy</h3>
-                    <p>Custom growth plan with clear milestones, content pillars, and a differentiation roadmap.</p>
-                </div>
-                <div class="process-step reveal reveal-d3">
-                    <div class="step-num">03</div>
-                    <h3>Execute</h3>
-                    <p>Premium content creation, campaign launches and performance tracking.</p>
-                </div>
-                <div class="process-step reveal reveal-d4">
-                    <div class="step-num">04</div>
-                    <h3>Scale</h3>
-                    <p>Monthly reviews, data-driven optimization, growth consulting, and strategy refinement.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===== PRICING ===== -->
-    <section class="pricing-section" id="pricing">
-        <div class="container">
-            <div class="reveal" style="text-align:center;">
-                <div class="section-tag"><i class="fa-solid fa-tags"></i> Pricing</div>
-                <h2 class="section-heading">Plans Built for <span class="text-lime">Growth.</span></h2>
-                <p class="section-sub center">Structured tiers designed to scale your business at every stage. Commit
-                    longer, save more.</p>
-            </div>
-
-            <!-- Duration Toggle -->
-            <div class="duration-toggle-wrap reveal">
-                <div class="duration-toggle" id="durationToggle">
-                    <div class="dur-option active" data-dur="monthly" id="durMonthly">Monthly</div>
-                    <div class="dur-option" data-dur="3mo" id="dur3mo">3 Months</div>
-                    <div class="dur-option" data-dur="6mo" id="dur6mo">6 Months</div>
-                    <div class="dur-slider" id="durSlider"></div>
-                </div>
-            </div>
-            <p class="duration-sub" id="durationSub">Flexible monthly plans. Cancel anytime.</p>
-
-            <!-- Core Plans -->
-            <div class="pricing-grid core-plans">
-                <!-- Starter -->
-                <div class="pricing-card reveal reveal-d1" id="planStarter">
-                    <h3>Starter</h3>
-                    <p class="pc-desc">For startups & local businesses wanting consistent online presence.</p>
-                    <div class="price-block">
-                        <div class="price-original dur-hide" id="starterOriginal"></div>
-                        <div class="price"><span class="currency">₹</span><span class="price-num"
-                                id="starterPrice">3,000</span> <span class="price-period">/month</span></div>
-                        <div class="savings-badge dur-hide" id="starterSavings"></div>
-                        <div class="price-total dur-hide" id="starterTotal"></div>
+            <div class="container hero-layout">
+                <!-- Left Copy -->
+                <div class="hero-copy">
+                    <div class="eyebrow reveal">
+                        <span class="live-dot"></span>
+                        <span>Ahmedabad &amp; Pan-India Growth Agency</span>
                     </div>
-                    <div class="duration-bonus dur-hide" id="starterBonus"></div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-check"></i> 4-5 High-Quality Posters</li>
-                        <li><i class="fa-solid fa-check"></i> 3-4 Reels</li>
-                        <li><i class="fa-solid fa-check"></i> Basic Instagram Profile Optimization</li>
-                        <li><i class="fa-solid fa-check"></i> Hashtags + Captions</li>
-                        <li><i class="fa-solid fa-check"></i> 1 Platform (Instagram)</li>
-                    </ul>
-                    <a href="https://wa.me/919724970993" class="sel-btn outline">Select Plan</a>
-                </div>
 
-                <!-- Builder -->
-                <div class="pricing-card popular reveal reveal-d2" id="planBuilder">
-                    <div class="pop-badge">Most Popular</div>
-                    <h3 style="margin-top:10px;">Builder</h3>
-                    <p class="pc-desc">For growing brands that want to dominate their niche.</p>
-                    <div class="price-block">
-                        <div class="price-original dur-hide" id="builderOriginal"></div>
-                        <div class="price"><span class="currency">₹</span><span class="price-num"
-                                id="builderPrice">8,000</span> <span class="price-period">/month</span></div>
-                        <div class="savings-badge dur-hide" id="builderSavings"></div>
-                        <div class="price-total dur-hide" id="builderTotal"></div>
+                    <h1 class="hero-title reveal reveal-d1">
+                        We turn quiet pages into
+                        <span class="rotator-wrap" aria-live="polite">
+                            <span class="rotator-word active">viral brands.</span>
+                            <span class="rotator-word">daily inquiries.</span>
+                            <span class="rotator-word">walk-in traffic.</span>
+                            <span class="rotator-word">local leaders.</span>
+                        </span>
+                    </h1>
+
+                    <p class="hero-lead reveal reveal-d2">
+                        No fake hype or vanity promises. Just sharp positioning, scroll-stopping reels,
+                        consistent brand visuals, and targeted ads built to grow real customers.
+                    </p>
+
+                    <div class="hero-ctas reveal reveal-d3">
+                        <!-- Uncomment when #results section is live:
+                        <a href="#results" class="btn btn-coral btn-magnetic">
+                            See Before &amp; After <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        -->
+                        <a href="#pricing" class="btn btn-coral btn-magnetic">
+                            See Plans &amp; Pricing <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+                        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20let%27s%20discuss%20growing%20my%20brand."
+                            class="btn btn-outline-ink btn-magnetic" target="_blank" rel="noopener"
+                            data-track="whatsapp" data-track-label="hero_whatsapp">
+                            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
                     </div>
-                    <div class="duration-bonus dur-hide" id="builderBonus"></div>
-                    <div class="includes-note">Everything in Starter, plus:</div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-check"></i> 5 Premium Posters/Carousels</li>
-                        <li><i class="fa-solid fa-check"></i> 6-8 Trending Reels</li>
-                        <li><i class="fa-solid fa-check"></i> SEO Optimized Captions</li>
-                        <li><i class="fa-solid fa-check"></i> 2 Platforms (Instagram + Facebook)</li>
-                        <li><i class="fa-solid fa-check"></i> Market Trend Research</li>
-                        <li class="highlight-feature"><i class="fa-solid fa-star"></i> 1 Cinematic Shoot / 2 Extra Reels
-                        </li>
-                    </ul>
-                    <a href="https://wa.me/919724970993" class="sel-btn filled">Select Plan</a>
-                </div>
 
-                <!-- Dominator -->
-                <div class="pricing-card premium reveal reveal-d3" id="planDominator">
-                    <div class="pop-badge">Premium</div>
-                    <h3 style="margin-top:10px;">Dominator</h3>
-                    <p class="pc-desc">For serious brands wanting to own their industry & maximize leads.</p>
-                    <div class="price-block">
-                        <div class="price-original dur-hide" id="dominatorOriginal"></div>
-                        <div class="price"><span class="currency">₹</span><span class="price-num"
-                                id="dominatorPrice">12,000</span> <span class="price-period">/month</span></div>
-                        <div class="savings-badge dur-hide" id="dominatorSavings"
-                            style="background:rgba(255,215,0,0.1);border-color:rgba(255,215,0,0.25);color:#ffd700;">
+                    <div class="hero-proof reveal reveal-d4">
+                        <div class="proof-item">
+                            <span class="proof-num" data-target="45" data-suffix="+">45+</span>
+                            <span class="proof-label">Local Brands Grown</span>
                         </div>
-                        <div class="price-total dur-hide" id="dominatorTotal"></div>
+                        <div class="proof-divider" aria-hidden="true"></div>
+                        <div class="proof-item">
+                            <span class="proof-num" data-target="1000" data-suffix="+">1,000+</span>
+                            <span class="proof-label">Reels Produced</span>
+                        </div>
+                        <div class="proof-divider" aria-hidden="true"></div>
+                        <div class="proof-item">
+                            <span class="proof-num">100%</span>
+                            <span class="proof-label">Honest Reporting</span>
+                        </div>
                     </div>
-                    <div class="duration-bonus dur-hide" id="dominatorBonus"></div>
-                    <div class="includes-note">Everything in Builder, plus:</div>
-                    <ul class="pricing-features">
-                        <li><i class="fa-solid fa-check"></i> 6-7 Posts (Carousel + Infographics)</li>
-                        <li><i class="fa-solid fa-check"></i> 10-12 High-Production Reels</li>
-                        <li class="highlight-feature"><i class="fa-solid fa-star"></i> 2 Cinematic Shoot or 3 Extra
-                            Reels</li>
-                        <li class="highlight-feature"><i class="fa-solid fa-star"></i> Business Consulting Included</li>
-                        <li><i class="fa-solid fa-check"></i> 3 Platforms (Insta + FB + Google)</li>
-                        <li><i class="fa-solid fa-check"></i> Ads Management</li>
-                        <li><i class="fa-solid fa-check"></i> Competitor Analysis</li>
-                        <li><i class="fa-solid fa-check"></i> Market Trends & Growth Strategy</li>
-                        <li><i class="fa-solid fa-check"></i> Priority Support</li>
-                    </ul>
-                    <a href="https://wa.me/919724970993?text=Hi%20Postify,%20I'm%20interested%20in%20the%20Dominator%20Plan"
-                        class="sel-btn filled">Select Dominator Plan</a>
+                </div>
+
+                <!-- Right Interactive 3D Transformation Stage -->
+                <div class="hero-stage-wrap reveal reveal-d2">
+                    <div class="hero-stage" id="heroStage" data-state="after">
+                        <div class="stage-shadow" aria-hidden="true"></div>
+
+                        <!-- Back Layer: BEFORE snapshot -->
+                        <div class="stage-card stage-before" aria-label="Before Postify Marketing preview">
+                            <div class="stage-card-top">
+                                <span class="stage-pill pill-before"><i class="fa-solid fa-arrow-trend-down"></i>
+                                    BEFORE</span>
+                                <span class="stage-handle">@yourbrand</span>
+                            </div>
+                            <div class="mini-feed mini-feed-weak">
+                                <div class="mf-tile"><span>210</span></div>
+                                <div class="mf-tile"><span>148</span></div>
+                                <div class="mf-tile"><span>96</span></div>
+                                <div class="mf-tile"><span>312</span></div>
+                                <div class="mf-tile"><span>185</span></div>
+                                <div class="mf-tile"><span>120</span></div>
+                            </div>
+                            <div class="stage-metrics">
+                                <div>
+                                    <span class="sm-label">Avg. Reel Views</span>
+                                    <span class="sm-val sm-muted">~180</span>
+                                </div>
+                                <div>
+                                    <span class="sm-label">Profile Clarity</span>
+                                    <span class="sm-val sm-muted">Low</span>
+                                </div>
+                            </div>
+                            <p class="stage-note">Scattered posts, weak hooks &amp; low visibility.</p>
+                        </div>
+
+                        <!-- Front Layer: AFTER snapshot -->
+                        <div class="stage-card stage-after" aria-label="After Postify Marketing preview">
+                            <div class="stage-card-top">
+                                <span class="stage-pill pill-after"><i class="fa-solid fa-bolt"></i> AFTER</span>
+                                <span class="stage-handle">@yourbrand <i class="fa-solid fa-circle-check"></i></span>
+                            </div>
+
+                            <div class="stage-chart">
+                                <div class="chart-head">
+                                    <span>Reach Momentum</span>
+                                    <span class="chart-badge"><i class="fa-solid fa-arrow-up"></i> Viral Surge</span>
+                                </div>
+                                <svg viewBox="0 0 260 80" class="chart-svg" fill="none"
+                                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <defs>
+                                        <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+                                            <stop offset="0%" stop-color="#FF4D2E" stop-opacity="0.32" />
+                                            <stop offset="100%" stop-color="#FF4D2E" stop-opacity="0.02" />
+                                        </linearGradient>
+                                    </defs>
+                                    <path
+                                        d="M4 68 C34 66, 52 58, 76 52 C102 45, 118 50, 146 34 C174 18, 196 22, 222 10 C236 5, 248 6, 256 4 L256 76 L4 76 Z"
+                                        fill="url(#areaGrad)" />
+                                    <path class="chart-line"
+                                        d="M4 68 C34 66, 52 58, 76 52 C102 45, 118 50, 146 34 C174 18, 196 22, 222 10 C236 5, 248 6, 256 4"
+                                        stroke="#FF4D2E" stroke-width="3" stroke-linecap="round" />
+                                    <circle cx="256" cy="4" r="4.5" fill="#2563EB" stroke="#fff" stroke-width="2" />
+                                </svg>
+                            </div>
+
+                            <div class="mini-feed mini-feed-strong">
+                                <div class="mf-tile hot"><i class="fa-solid fa-play"></i><span>142K</span></div>
+                                <div class="mf-tile mid"><i class="fa-solid fa-play"></i><span>68K</span></div>
+                                <div class="mf-tile hot"><i class="fa-solid fa-play"></i><span>210K</span></div>
+                            </div>
+
+                            <div class="stage-metrics">
+                                <div>
+                                    <span class="sm-label">Brand Look</span>
+                                    <span class="sm-val sm-cobalt">Premium</span>
+                                </div>
+                                <div>
+                                    <span class="sm-label">Customer Flow</span>
+                                    <span class="sm-val sm-emerald">Consistent</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Floating 3D Depth Chips -->
+                        <div class="float-chip chip-1">
+                            <i class="fa-solid fa-fire"></i>
+                            <span>Stronger Hooks</span>
+                        </div>
+                        <div class="float-chip chip-2">
+                            <i class="fa-solid fa-users"></i>
+                            <span>Real Inquiries</span>
+                        </div>
+                        <div class="float-chip chip-3">
+                            <i class="fa-solid fa-chart-line"></i>
+                            <span>Data-Backed</span>
+                        </div>
+                    </div>
+
+                    <!-- Stage State Switcher -->
+                    <div class="stage-controls" role="group" aria-label="Preview transformation state">
+                        <button type="button" class="stage-btn" data-set-stage="before">
+                            <i class="fa-regular fa-eye-slash"></i> Before Us
+                        </button>
+                        <button type="button" class="stage-btn active" data-set-stage="after">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> After Postify
+                        </button>
+                    </div>
                 </div>
             </div>
+        </section>
 
-            <!-- Trust Strip -->
-            <div class="trust-strip reveal">
-                <div class="trust-item"><i class="fa-solid fa-shield-halved"></i> No Lock-in Contracts</div>
-                <div class="trust-item"><i class="fa-solid fa-palette"></i> 100% Custom Content</div>
-                <div class="trust-item"><i class="fa-solid fa-rocket"></i> Commit Longer, Save More</div>
-                <div class="trust-item"><i class="fa-solid fa-headset"></i> Dedicated Support</div>
+        <!-- ===== TRUSTED BY CLIENT WALL (41+ Brands) ===== -->
+        <section class="trusted-strip" id="clients" aria-label="Trusted client brands">
+            <div class="container">
+                <div class="clients-head reveal">
+                    <div class="clients-title-wrap">
+                        <span class="section-tag"><i class="fa-solid fa-handshake"></i> Client Roster</span>
+                        <h2 class="clients-heading">Trusted by <span class="text-coral">45+ growing businesses</span>
+                            across Ahmedabad &amp; India</h2>
+                        <p class="clients-sub">From local stores to scaling brands — hover any card to pause, filter by
+                            industry, or switch to view all clients at once.</p>
+                    </div>
+                    <div class="clients-view-toggle" role="group" aria-label="Client display mode">
+                        <button type="button" class="cv-btn active" data-client-view="ribbon" aria-pressed="true">
+                            <i class="fa-solid fa-wave-square"></i> Showcase
+                        </button>
+                        <button type="button" class="cv-btn" data-client-view="grid" aria-pressed="false">
+                            <i class="fa-solid fa-grip"></i> View All <span id="clientsTotalCount">41</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Dynamic Category Filter Pills (counts computed automatically by master.js) -->
+                <div class="clients-filters reveal" id="clientsFilters" role="tablist"
+                    aria-label="Filter clients by industry"></div>
             </div>
 
-            <p class="pricing-note reveal">Not sure which plan is right for your business? <a
-                    href="https://wa.me/919724970993">Let's have a quick chat →</a></p>
+            <!-- Interactive Showcase Canvas (3 counter-scrolling ribbons OR full filterable grid) -->
+            <div class="clients-canvas" id="clientsCanvas" data-mode="ribbon">
+                <!-- Source of truth for SEO & easy editing: add/edit clients here -->
+                <div class="trusted-logos" id="clientsSource">
+                    <span data-cat="food" data-sub="Restaurant">Shree Khodiyar Kathiyawadi</span>
+                    <span data-cat="food" data-sub="Kitchen">The Kerla Kitchen</span>
+                    <span data-cat="fashion" data-sub="Western Wear">Western Nagri</span>
+                    <span data-cat="food" data-sub="Desserts">Mint Ice-cream</span>
+                    <span data-cat="fashion" data-sub="Boutique">Sakhi Fashion</span>
+                    <span data-cat="beauty" data-sub="Beauty Studio">Noor Beauty Care</span>
+                    <span data-cat="services" data-sub="Diagnostics">Dr Lal Path Labs</span>
+                    <span data-cat="food" data-sub="Snacks">Yogesh Khaman</span>
+                    <span data-cat="travel" data-sub="Tours">Jay Mahakali Tours</span>
+                    <span data-cat="realty" data-sub="Interiors">Ramdev Decor</span>
+                    <span data-cat="services" data-sub="IT Services">AK IT Solution</span>
+                    <span data-cat="fashion" data-sub="Apparel">Fashion Scale</span>
+                    <span data-cat="travel" data-sub="Dance &amp; Events">Shakti Keshav Garba</span>
+                    <span data-cat="services" data-sub="Tech Retail">Shiv Enterprise</span>
+                    <span data-cat="fashion" data-sub="Jewellery">Parshwa Gold</span>
+                    <span data-cat="food" data-sub="Food Brand">Egg World</span>
+                    <span data-cat="food" data-sub="Cafe">The Black Bird's Cafe</span>
+                    <span data-cat="fashion" data-sub="Apparel">Rana's Fashion</span>
+                    <span data-cat="realty" data-sub="Real Estate">Raj Devlopers</span>
+                    <span data-cat="travel" data-sub="Travel">Waycation Tours</span>
+                    <span data-cat="fashion" data-sub="Garments">Khodiyar Garments</span>
+                    <span data-cat="beauty" data-sub="Salon">Empire Salon</span>
+                    <span data-cat="services" data-sub="Sports">Aparshakti Sports</span>
+                    <span data-cat="food" data-sub="Fast Food">City Vadapav</span>
+                    <span data-cat="realty" data-sub="Furniture">Kensho Furniture</span>
+                    <span data-cat="services" data-sub="Exports">Nexora International</span>
+                    <span data-cat="food" data-sub="Food Brand">Bite Bliss</span>
+                    <span data-cat="beauty" data-sub="Salon">India Salon</span>
+                    <span data-cat="fashion" data-sub="Sarees &amp; Silk">Urmi Silk Palace</span>
+                    <span data-cat="beauty" data-sub="Grooming">A-One Salon</span>
+                    <span data-cat="fashion" data-sub="Boutique">Treasure by 2 Sisters</span>
+                    <span data-cat="fashion" data-sub="Eyewear">Zaveri Optical</span>
+                    <span data-cat="services" data-sub="Finance">Loan Marks</span>
+                    <span data-cat="travel" data-sub="Adventure">AK The Travel trek</span>
+                    <span data-cat="fashion" data-sub="Kids Wear">Pawan Kid's wear</span>
+                    <span data-cat="fashion" data-sub="Apparel">Style Heaven</span>
+                    <span data-cat="services" data-sub="Auto Care">Detailing Daddy</span>
+                    <span data-cat="services" data-sub="Packaging">Atul Paperbox</span>
+                    <span data-cat="fashion" data-sub="Fashion">Elegant Layers</span>
+                    <span data-cat="services" data-sub="Education">Skill Kit Design Institute</span>
+                    <span data-cat="fashion" data-sub="Menswear">Mr Mens Wear</span>
+                </div>
+                <div class="clients-ribbons" id="clientsRibbons"></div>
+                <div class="container">
+                    <div class="clients-grid" id="clientsGrid"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== KINETIC INDUSTRY MARQUEE ===== -->
+        <section class="marquee-band" aria-label="Industries we help grow">
+            <div class="marquee-track">
+                <div class="marquee-group">
+                    <span><i class="fa-solid fa-glasses"></i> Optical Stores</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-scissors"></i> Salons &amp; Grooming</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-bag-shopping"></i> Fashion Boutiques</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-spa"></i> Beauty Studios</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-utensils"></i> Cafes &amp; Food Brands</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-plane-departure"></i> Travel Agencies</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-laptop"></i> Tech Retail</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-music"></i> Academies &amp; Events</span>
+                    <span class="m-dot">✦</span>
+                </div>
+                <div class="marquee-group" aria-hidden="true">
+                    <span><i class="fa-solid fa-glasses"></i> Optical Stores</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-scissors"></i> Salons &amp; Grooming</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-bag-shopping"></i> Fashion Boutiques</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-spa"></i> Beauty Studios</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-utensils"></i> Cafes &amp; Food Brands</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-plane-departure"></i> Travel Agencies</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-laptop"></i> Tech Retail</span>
+                    <span class="m-dot">✦</span>
+                    <span><i class="fa-solid fa-music"></i> Academies &amp; Events</span>
+                    <span class="m-dot">✦</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BEFORE & AFTER CLIENT RESULTS (COMMENTED OUT UNTIL REAL PHOTOS ARE READY) =====
+        <section class="results-section" id="results">
+            <div class="container">
+                <div class="section-head split reveal">
+                    <div>
+                        <span class="section-tag"><i class="fa-solid fa-code-compare"></i> Client Transformations</span>
+                        <h2 class="section-title">Before &amp; After.<br><span class="text-coral">Real Proof.</span>
+                        </h2>
+                    </div>
+                    <div class="section-head-side">
+                        <p class="section-sub">
+                            Drag the handle across any result to compare where a brand started — low views, weak visuals,
+                            no visibility — against where we took them.
+                        </p>
+                        <div class="results-toolbar">
+                            <div class="view-toggle" role="group" aria-label="Comparison view mode">
+                                <button type="button" class="vt-btn active" data-view="slider">
+                                    <i class="fa-solid fa-sliders"></i> Slider
+                                </button>
+                                <button type="button" class="vt-btn" data-view="split">
+                                    <i class="fa-solid fa-table-columns"></i> Side by Side
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                [Category Filter Pills]
+                <div class="filter-bar reveal" id="resultsFilters" role="tablist" aria-label="Filter client results">
+                    <button type="button" class="filter-pill active" data-filter="all" role="tab">All Results</button>
+                    <button type="button" class="filter-pill" data-filter="beauty" role="tab">Beauty &amp;
+                        Salon</button>
+                    <button type="button" class="filter-pill" data-filter="fashion" role="tab">Fashion &amp;
+                        Retail</button>
+                    <button type="button" class="filter-pill" data-filter="food" role="tab">Food &amp; Travel</button>
+                </div>
+
+                [Before/After Cards injected by master.js]
+                <div class="results-grid" id="resultsGrid"></div>
+
+                <div class="results-footnote reveal">
+                    <div>
+                        <p><i class="fa-solid fa-camera"></i> Each card compares <strong>2 real snapshots</strong> — before
+                            working with Postify Marketing vs. after strategy, production &amp; growth optimization.</p>
+                        <p class="results-disclaimer">Actual client snapshots. Results vary by starting point, niche, and consistency.</p>
+                    </div>
+                    <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I%20want%20results%20like%20these%20for%20my%20brand."
+                        class="inline-link" target="_blank" rel="noopener"
+                        data-track="whatsapp" data-track-label="results_footnote">
+                        Want this transformation for your page? Let's talk <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+        END BEFORE & AFTER CLIENT RESULTS -->
+
+        <!-- ===== WHAT WE FIX (3D FLIP BENTO GRID) ===== -->
+        <section class="services-section dark-band" id="services">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <span class="section-tag tag-dark"><i class="fa-solid fa-layer-group"></i> What We Actually
+                        Fix</span>
+                    <h2 class="section-title text-white">Why most pages stall —<br><span class="text-coral">and how we
+                            fix it.</span></h2>
+                    <p class="section-sub sub-dark center">Tap or hover any card to flip it and see the exact system we
+                        build behind the scenes.</p>
+                </div>
+
+                <div class="flip-grid">
+                    <!-- Card 1 -->
+                    <div class="flip-card reveal reveal-d1" tabindex="0" role="button"
+                        aria-label="Flip card: Low Views & Dead Reach">
+                        <div class="flip-card-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-num">01</span>
+                                <div class="flip-icon icon-coral"><i class="fa-solid fa-eye-slash"></i></div>
+                                <h3>Low Views &amp; Dead Reach</h3>
+                                <p>Posting consistently yet stuck under a few hundred views with zero momentum.</p>
+                                <span class="flip-hint"><i class="fa-solid fa-rotate"></i> Flip for fix</span>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <span class="flip-tag">Our Fix</span>
+                                <h3>Hook-First Viral Reels</h3>
+                                <p>Scroll-stopping first 3 seconds, trending audio timing, sharper pacing, and
+                                    repeatable
+                                    formats engineered for shares and saves.</p>
+                                <ul class="flip-list">
+                                    <li><i class="fa-solid fa-check"></i> Scripted hooks &amp; shot lists</li>
+                                    <li><i class="fa-solid fa-check"></i> Retention-focused editing</li>
+                                    <li><i class="fa-solid fa-check"></i> Weekly trend adaptation</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="flip-card reveal reveal-d2" tabindex="0" role="button"
+                        aria-label="Flip card: Amateur Brand Look">
+                        <div class="flip-card-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-num">02</span>
+                                <div class="flip-icon icon-cobalt"><i class="fa-solid fa-swatchbook"></i></div>
+                                <h3>Forgettable, Messy Feed</h3>
+                                <p>Random fonts, inconsistent lighting, and templates that fail to build trust.</p>
+                                <span class="flip-hint"><i class="fa-solid fa-rotate"></i> Flip for fix</span>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <span class="flip-tag">Our Fix</span>
+                                <h3>Premium Visual Identity</h3>
+                                <p>We overhaul your bio, highlights, color rhythm, posters, and shoot direction so
+                                    customers immediately see you as a trusted brand.</p>
+                                <ul class="flip-list">
+                                    <li><i class="fa-solid fa-check"></i> Full profile optimization</li>
+                                    <li><i class="fa-solid fa-check"></i> Cohesive carousels &amp; reels</li>
+                                    <li><i class="fa-solid fa-check"></i> Guided camera confidence</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="flip-card reveal reveal-d3" tabindex="0" role="button"
+                        aria-label="Flip card: Views Without Customers">
+                        <div class="flip-card-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-num">03</span>
+                                <div class="flip-icon icon-emerald"><i class="fa-solid fa-filter-circle-xmark"></i>
+                                </div>
+                                <h3>Likes With Zero Inquiries</h3>
+                                <p>Entertainment content that gets scrolled past without bringing real buyers or DMs.
+                                </p>
+                                <span class="flip-hint"><i class="fa-solid fa-rotate"></i> Flip for fix</span>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <span class="flip-tag">Our Fix</span>
+                                <h3>Conversion &amp; Ad Funnels</h3>
+                                <p>Local SEO captions, clear offer calls-to-action, and targeted Meta Ads that bring
+                                    genuine inquiries and store walk-ins.</p>
+                                <ul class="flip-list">
+                                    <li><i class="fa-solid fa-check"></i> High-intent ad targeting</li>
+                                    <li><i class="fa-solid fa-check"></i> WhatsApp &amp; DM conversion flow</li>
+                                    <li><i class="fa-solid fa-check"></i> Clear offer positioning</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 4 -->
+                    <div class="flip-card reveal reveal-d4" tabindex="0" role="button"
+                        aria-label="Flip card: No Clear Strategy">
+                        <div class="flip-card-inner">
+                            <div class="flip-face flip-front">
+                                <span class="flip-num">04</span>
+                                <div class="flip-icon icon-amber"><i class="fa-solid fa-compass"></i></div>
+                                <h3>Guessing What To Post</h3>
+                                <p>Copying competitors blindly with no monthly roadmap, pillars, or feedback loop.</p>
+                                <span class="flip-hint"><i class="fa-solid fa-rotate"></i> Flip for fix</span>
+                            </div>
+                            <div class="flip-face flip-back">
+                                <span class="flip-tag">Our Fix</span>
+                                <h3>Growth Consulting &amp; Data</h3>
+                                <p>Competitor breakdown, content pillars, monthly reviews, and direct guidance so every
+                                    post has a measurable business purpose.</p>
+                                <ul class="flip-list">
+                                    <li><i class="fa-solid fa-check"></i> Competitor gap analysis</li>
+                                    <li><i class="fa-solid fa-check"></i> Monthly performance review</li>
+                                    <li><i class="fa-solid fa-check"></i> Direct WhatsApp support</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== 4-STEP GROWTH TIMELINE ===== -->
+        <section class="process-section" id="process">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <span class="section-tag"><i class="fa-solid fa-route"></i> How We Work</span>
+                    <h2 class="section-title">From Invisible to <span class="text-coral">Unmissable.</span></h2>
+                    <p class="section-sub center">A clear 4-step workflow designed to move fast without cutting corners.
+                    </p>
+                </div>
+
+                <div class="timeline" id="processTimeline">
+                    <div class="timeline-rail" aria-hidden="true">
+                        <div class="timeline-fill" id="timelineFill"></div>
+                    </div>
+
+                    <div class="timeline-step reveal reveal-d1">
+                        <div class="ts-marker">01</div>
+                        <div class="ts-card">
+                            <span class="ts-kicker">Week 1</span>
+                            <h3>Discovery &amp; Research</h3>
+                            <p>We diagnose why your current content isn't converting, study local competitors, and
+                                uncover what makes customers choose you.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step reveal reveal-d2">
+                        <div class="ts-marker">02</div>
+                        <div class="ts-card">
+                            <span class="ts-kicker">Week 1–2</span>
+                            <h3>Strategy &amp; Positioning</h3>
+                            <p>A custom content calendar with strong hook concepts, brand visual direction, profile
+                                optimization, and clear monthly goals.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step reveal reveal-d3">
+                        <div class="ts-marker">03</div>
+                        <div class="ts-card">
+                            <span class="ts-kicker">Ongoing</span>
+                            <h3>Create, Shoot &amp; Launch</h3>
+                            <p>Scroll-stopping reels, crisp posters/carousels, SEO captions, and campaign rollouts
+                                designed to grab attention immediately.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-step reveal reveal-d4">
+                        <div class="ts-marker">04</div>
+                        <div class="ts-card">
+                            <span class="ts-kicker">Monthly</span>
+                            <h3>Optimize &amp; Scale</h3>
+                            <p>We double down on winning formats, refine ad targeting, and review honest numbers so your
+                                growth compounds every month.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Interactive First 30 Days Roadmap Card -->
+                <div class="roadmap-card reveal" id="first30Days">
+                    <div class="roadmap-head">
+                        <div>
+                            <span class="roadmap-kicker"><i class="fa-solid fa-calendar-check"></i> Your First 30
+                                Days</span>
+                            <h3>What actually happens after you join</h3>
+                        </div>
+                        <div class="roadmap-tabs" role="tablist" aria-label="First 30 days breakdown">
+                            <button type="button" class="rm-tab active" data-week="1" role="tab"
+                                aria-selected="true">Week 1</button>
+                            <button type="button" class="rm-tab" data-week="2" role="tab" aria-selected="false">Week
+                                2</button>
+                            <button type="button" class="rm-tab" data-week="3" role="tab" aria-selected="false">Week
+                                3</button>
+                            <button type="button" class="rm-tab" data-week="4" role="tab" aria-selected="false">Week
+                                4</button>
+                        </div>
+                    </div>
+                    <div class="roadmap-bar">
+                        <div class="roadmap-bar-fill" id="roadmapBarFill"></div>
+                    </div>
+                    <div class="roadmap-body" id="roadmapBody" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== WHY POSTIFY (3-COLUMN COMPARISON) ===== -->
+        <section class="compare-section dark-band" id="compare">
+            <div class="parallax-orb p-orb-coral" data-parallax="0.16" aria-hidden="true"></div>
+            <div class="parallax-orb p-orb-cobalt" data-parallax="-0.12" aria-hidden="true"></div>
+            <div class="container">
+                <div class="section-head center reveal">
+                    <span class="section-tag tag-dark"><i class="fa-solid fa-scale-balanced"></i> Why Postify
+                        Marketing</span>
+                    <h2 class="section-title text-white">Compare what you<br><span class="text-coral">actually
+                            get.</span></h2>
+                    <p class="section-sub sub-dark center">Hiring one freelancer leaves gaps. Big agencies pass you to
+                        juniors. Here is how our 8-member crew compares side by side.</p>
+                </div>
+
+                <div class="vs-grid">
+                    <!-- Column 1: Random Freelancer -->
+                    <article class="vs-card spotlight-card reveal reveal-d1">
+                        <div class="vs-head">
+                            <span class="vs-kicker">Option 01</span>
+                            <h3>Random Freelancer</h3>
+                            <p>One person trying to do strategy, shooting, editing &amp; design.</p>
+                        </div>
+                        <ul class="vs-list">
+                            <li class="no"><i class="fa-solid fa-xmark"></i> No dedicated quality checks</li>
+                            <li class="no"><i class="fa-solid fa-xmark"></i> Rarely includes on-set coaching</li>
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Generalist editing only</li>
+                            <li class="no"><i class="fa-solid fa-xmark"></i> No content planner or trend desk</li>
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Replies slow down when busy</li>
+                            <li class="no"><i class="fa-solid fa-xmark"></i> Inconsistent monthly reporting</li>
+                        </ul>
+                    </article>
+
+                    <!-- Column 2: Postify Marketing (Highlighted) -->
+                    <article class="vs-card vs-card-postify spotlight-card reveal reveal-d2">
+                        <span class="vs-badge"><i class="fa-solid fa-bolt"></i> Best Fit for Growth</span>
+                        <div class="vs-head">
+                            <span class="vs-kicker">Option 02</span>
+                            <h3>Postify Marketing</h3>
+                            <p>An 8-member in-house crew focused on real local growth.</p>
+                        </div>
+                        <ul class="vs-list">
+                            <li class="yes"><i class="fa-solid fa-check"></i> Manager checks quality &amp; deadlines
+                            </li>
+                            <li class="yes"><i class="fa-solid fa-check"></i> Guided on-set coaching (even if shy)</li>
+                            <li class="yes"><i class="fa-solid fa-check"></i> 2 specialized editors (cinematic + talking
+                                head)</li>
+                            <li class="yes"><i class="fa-solid fa-check"></i> Dedicated content planner &amp; timely
+                                posting</li>
+                            <li class="yes"><i class="fa-solid fa-check"></i> Direct founder access on WhatsApp</li>
+                            <li class="yes"><i class="fa-solid fa-check"></i> Honest, jargon-free monthly reporting</li>
+                        </ul>
+                        <a href="#pricing" class="btn btn-coral btn-block">See Plans &amp; Pricing <i
+                                class="fa-solid fa-arrow-right"></i></a>
+                    </article>
+
+                    <!-- Column 3: Typical Agency -->
+                    <article class="vs-card spotlight-card reveal reveal-d3">
+                        <div class="vs-head">
+                            <span class="vs-kicker">Option 03</span>
+                            <h3>Typical Agency</h3>
+                            <p>High retainers, rigid contracts &amp; slow layered communication.</p>
+                        </div>
+                        <ul class="vs-list">
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Template-based bulk checks</li>
+                            <li class="no"><i class="fa-solid fa-xmark"></i> Hands-off shoot direction</li>
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Rotated junior editors</li>
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Recycled generic calendars</li>
+                            <li class="no"><i class="fa-solid fa-xmark"></i> Founder disappears after signup</li>
+                            <li class="partial"><i class="fa-solid fa-minus"></i> Vanity reach charts only</li>
+                        </ul>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== TEAM / CREW SECTION (COMMENTED OUT UNTIL REAL PHOTOS & NAMES ARE READY) =====
+        <section class="team-section" id="team">
+            <div class="container">
+                <div class="section-head split reveal">
+                    <div>
+                        <span class="section-tag"><i class="fa-solid fa-people-group"></i> Behind Postify Marketing</span>
+                        <h2 class="section-title">A dedicated crew,<br><span class="text-coral">not a solo freelancer.</span></h2>
+                    </div>
+                    <div class="section-head-side">
+                        <p class="section-sub">
+                            Your brand gets a real in-house creative and strategy team — from planning and on-set shoots
+                            to editing, design, and smooth monthly delivery.
+                        </p>
+                    </div>
+                </div>
+
+                [1. FOUNDER SPOTLIGHT]
+                <article class="founder-spotlight reveal reveal-d1">
+                    <div class="founder-photo">
+                        <div class="team-fallback fb-coral">
+                            <span class="team-initials founder-initials">D</span>
+                            <span class="team-slot-label">founder.jpg</span>
+                        </div>
+                        <img src="images/team/founder.jpg" alt="Dev — Founder of Postify Marketing" loading="lazy"
+                            onerror="this.classList.add('is-missing')">
+                        <span class="team-role-pill">Founder</span>
+                    </div>
+                    <div class="founder-body">
+                        <span class="founder-kicker"><i class="fa-solid fa-star"></i> Leadership &amp; Brand Strategy</span>
+                        <h3>Dev</h3>
+                        <p class="team-title">Founder &amp; Client Relations Lead</p>
+                        <p class="founder-desc">
+                            Personally leads client meetings, builds long-term client relationships, and works closely
+                            with every business owner on brand positioning so your marketing stands apart in the market.
+                        </p>
+                        <div class="founder-tags">
+                            <span><i class="fa-solid fa-handshake"></i> Client Meetings</span>
+                            <span><i class="fa-solid fa-heart"></i> Client Relationships</span>
+                            <span><i class="fa-solid fa-compass"></i> Brand Positioning</span>
+                        </div>
+                    </div>
+                </article>
+
+                [2. OPERATIONS & PLANNING]
+                <div class="crew-group-label reveal">
+                    <span>Operations &amp; Content Strategy</span>
+                    <em class="mobile-swipe-cue"><i class="fa-solid fa-arrows-left-right"></i> Swipe</em>
+                </div>
+                <div class="team-grid team-grid-2 mobile-crew-scroll">
+                    [Manager]
+                    <article class="team-card reveal reveal-d1">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-cobalt">
+                                <span class="team-initials"><i class="fa-solid fa-list-check"></i></span>
+                                <span class="team-slot-label">manager.jpg</span>
+                            </div>
+                            <img src="images/team/manager.jpg" alt="Manager at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill pill-cobalt">Manager</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Manager Name]</h3>
+                            <p class="team-title">Quality &amp; Scheduling Manager</p>
+                            <p class="team-desc">Checks the quality of every deliverable, makes sure everything stays on
+                                time, and schedules all shoots, client meetings, and timelines smoothly.</p>
+                        </div>
+                    </article>
+
+                    [Content Planner]
+                    <article class="team-card reveal reveal-d2">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-violet">
+                                <span class="team-initials"><i class="fa-solid fa-calendar-days"></i></span>
+                                <span class="team-slot-label">content-planner.jpg</span>
+                            </div>
+                            <img src="images/team/content-planner.jpg" alt="Content Planner at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill pill-violet">Content Planner</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Content Planner Name]</h3>
+                            <p class="team-title">Trend Research &amp; Publishing</p>
+                            <p class="team-desc">Researches trending content tailored to each brand, plans and schedules
+                                every post and reel, and ensures everything goes live right on time.</p>
+                        </div>
+                    </article>
+                </div>
+
+                [3. EDITORS & DESIGN]
+                <div class="crew-group-label reveal">
+                    <span>Post-Production &amp; Design</span>
+                    <em class="mobile-swipe-cue"><i class="fa-solid fa-arrows-left-right"></i> Swipe</em>
+                </div>
+                <div class="team-grid team-grid-3 mobile-crew-scroll">
+                    [Video Editor 1]
+                    <article class="team-card reveal reveal-d1">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-ink">
+                                <span class="team-initials"><i class="fa-solid fa-film"></i></span>
+                                <span class="team-slot-label">editor-1.jpg</span>
+                            </div>
+                            <img src="images/team/editor-1.jpg" alt="Cinematic Video Editor at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill">Editor 01</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Editor 1 Name]</h3>
+                            <p class="team-title">Cinematic &amp; Storytelling Editor</p>
+                            <p class="team-desc">Specialist in cinematic reels, emotional storytelling edits, and smooth
+                                walkthrough videos built to hold attention till the end.</p>
+                        </div>
+                    </article>
+
+                    [Video Editor 2]
+                    <article class="team-card reveal reveal-d2">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-ink">
+                                <span class="team-initials"><i class="fa-solid fa-microphone-lines"></i></span>
+                                <span class="team-slot-label">editor-2.jpg</span>
+                            </div>
+                            <img src="images/team/editor-2.jpg" alt="Talking Head Video Editor at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill">Editor 02</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Editor 2 Name]</h3>
+                            <p class="team-title">Talking Head &amp; Product Editor</p>
+                            <p class="team-desc">Specialist in crisp talking-head reels, punchy captions, and high-converting
+                                product showcase edits.</p>
+                        </div>
+                    </article>
+
+                    [Graphic Designer]
+                    <article class="team-card reveal reveal-d3">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-emerald">
+                                <span class="team-initials"><i class="fa-solid fa-pen-nib"></i></span>
+                                <span class="team-slot-label">designer.jpg</span>
+                            </div>
+                            <img src="images/team/designer.jpg" alt="Graphic Designer at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill pill-emerald">Graphic Designer</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Designer Name]</h3>
+                            <p class="team-title">Posters, Carousels &amp; Identity</p>
+                            <p class="team-desc">Designs clean, cohesive visual feeds, promotional creatives, and scroll-worthy
+                                carousels that build instant brand trust.</p>
+                        </div>
+                    </article>
+                </div>
+
+                [4. VIDEOGRAPHERS]
+                <div class="crew-group-label reveal">
+                    <span>On-Set Videography Crew</span>
+                    <em class="mobile-swipe-cue"><i class="fa-solid fa-arrows-left-right"></i> Swipe</em>
+                </div>
+                <div class="team-grid team-grid-2 mobile-crew-scroll">
+                    [Videographer 1]
+                    <article class="team-card reveal reveal-d1">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-amber">
+                                <span class="team-initials"><i class="fa-solid fa-mobile-screen-button"></i></span>
+                                <span class="team-slot-label">videographer-1.jpg</span>
+                            </div>
+                            <img src="images/team/videographer-1.jpg" alt="iPhone Cinematographer at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill pill-amber">Videographer 01</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Videographer 1 Name]</h3>
+                            <p class="team-title">iPhone Cinematography Specialist</p>
+                            <p class="team-desc">Expert in agile, high-impact cinematography shot on iPhone — capturing
+                                crisp angles, natural movement, and trend-ready reels on location.</p>
+                        </div>
+                    </article>
+
+                    [Videographer 2]
+                    <article class="team-card reveal reveal-d2">
+                        <div class="team-photo">
+                            <div class="team-fallback fb-amber">
+                                <span class="team-initials"><i class="fa-solid fa-video"></i></span>
+                                <span class="team-slot-label">videographer-2.jpg</span>
+                            </div>
+                            <img src="images/team/videographer-2.jpg" alt="Camera and iPhone Videographer at Postify Marketing" loading="lazy"
+                                onerror="this.classList.add('is-missing')">
+                            <span class="team-role-pill pill-amber">Videographer 02</span>
+                        </div>
+                        <div class="team-body">
+                            <h3>[Videographer 2 Name]</h3>
+                            <p class="team-title">Camera &amp; iPhone Production Specialist</p>
+                            <p class="team-desc">Shoots on both professional camera and iPhone — expert in product shoots,
+                                business shoots, storytelling, and cinematic brand films.</p>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="team-promise reveal">
+                    <div class="team-promise-text">
+                        <strong>8-Member Creative &amp; Growth Crew</strong>
+                        <span>Founder &middot; Manager &middot; Content Planner &middot; 2 Editors &middot; Graphic Designer &middot; 2 Videographers</span>
+                    </div>
+                    <p class="capacity-note"><i class="fa-solid fa-circle-info"></i> We take on <strong>4–5 new brands per month</strong> so every client gets personal attention.</p>
+                </div>
+            </div>
+        </section>
+        END TEAM / CREW SECTION -->
+
+        <!-- ===== TESTIMONIALS — 3D SWIPEABLE CARD STACK ===== -->
+        <section class="deck-section dark-band" id="testimonials">
+            <div class="parallax-orb p-orb-deck-1" data-parallax="0.18" aria-hidden="true"></div>
+            <div class="parallax-orb p-orb-deck-2" data-parallax="-0.14" aria-hidden="true"></div>
+            <div class="container deck-layout">
+                <div class="deck-info spotlight-card reveal">
+                    <span class="section-tag tag-dark"><i class="fa-solid fa-quote-left"></i> Client Stories</span>
+                    <h2 class="section-title text-white">Real words from<br><span class="text-coral">real
+                            founders.</span></h2>
+                    <p class="section-sub sub-dark">
+                        From optical stores and boutiques to salons, cafes, and travel brands — swipe through the stack
+                        to see what working with Postify Marketing feels like.
+                    </p>
+
+                    <div class="deck-progress-wrap">
+                        <div class="deck-counter">
+                            <span id="deckCurrent">01</span>
+                            <span class="deck-slash">/</span>
+                            <span id="deckTotal">12</span>
+                        </div>
+                        <div class="deck-bar">
+                            <div class="deck-bar-fill" id="deckBarFill"></div>
+                        </div>
+                    </div>
+
+                    <div class="deck-controls">
+                        <button type="button" class="deck-btn" id="deckPrev" aria-label="Previous review">
+                            <i class="fa-solid fa-arrow-left"></i>
+                        </button>
+                        <button type="button" class="deck-btn deck-btn-primary" id="deckNext" aria-label="Next review">
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+                        <span class="deck-drag-hint"><i class="fa-solid fa-hand-pointer"></i> Drag or swipe cards</span>
+                    </div>
+                </div>
+
+                <div class="deck-stage-wrap reveal reveal-d2">
+                    <div class="card-deck" id="cardDeck" tabindex="0" aria-label="Swipeable client reviews">
+                        <!-- Cards injected by master.js -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Review Full Modal -->
+        <div class="review-modal-overlay" id="reviewModal" role="dialog" aria-modal="true"
+            aria-labelledby="reviewModalName">
+            <div class="review-modal-card" id="reviewModalContent">
+                <button type="button" class="review-modal-close" id="reviewModalClose" aria-label="Close review">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+                <div id="reviewModalBody"></div>
+            </div>
         </div>
-    </section>
 
-    <!-- ===== FAQ ===== -->
-    <section class="faq-section" id="faq">
-        <div class="container">
-            <div class="reveal" style="text-align:center;">
-                <div class="section-tag"><i class="fa-solid fa-circle-question"></i> FAQ</div>
-                <h2 class="section-heading">Common <span class="text-lime">Questions.</span></h2>
-                <p class="section-sub center">Everything you need to know before getting started.</p>
-            </div>
-            <div class="faq-list">
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>How long before I see results?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Most clients see noticeable improvements in engagement and reach
-                            within the first 30 days. Significant lead generation and business growth typically kicks in
-                            by month 2-3, depending on your industry and starting point.</div>
-                    </div>
+        <!-- ===== PRICING ===== -->
+        <section class="pricing-section" id="pricing">
+            <div class="container">
+                <div class="section-head center reveal">
+                    <span class="section-tag"><i class="fa-solid fa-tags"></i> Transparent Pricing</span>
+                    <h2 class="section-title">Plans Built for <span class="text-coral">Growth.</span></h2>
+                    <p class="section-sub center">Structured tiers designed to scale your business at every stage.
+                        Commit longer, save more.</p>
                 </div>
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>Do you work with businesses outside of Ahmedabad?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Absolutely! While we have a strong local presence in Ahmedabad, we
-                            work with brands across India. All our communication and strategy sessions can happen
-                            virtually.</div>
-                    </div>
-                </div>
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>What platforms do you manage?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">It depends on your plan: Starter covers Instagram, Builder covers
-                            Instagram + Facebook, and Dominator covers Instagram, Facebook, and Google My Business. Our
-                            Elite and Empire plans cover all platforms. Your investment grows with your reach.</div>
-                    </div>
-                </div>
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>What's included in Business Consulting?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">We show you how to grow your business differently from your
-                            competitors — with strategies that actually work and generate real inquiries. This includes
-                            competitor analysis, market positioning, differentiation roadmaps, and 1-on-1 strategy
-                            sessions tailored to your business.</div>
-                    </div>
-                </div>
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>How do we communicate during the project?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">We use WhatsApp for day-to-day communication and quick updates.
-                            Monthly strategy calls happen via Google Meet or in-person (for Ahmedabad clients).</div>
-                    </div>
-                </div>
-                <div class="faq-item reveal">
-                    <div class="faq-question" onclick="this.parentElement.classList.toggle('active')">
-                        <span>Do I own the content you create for my brand?</span>
-                        <div class="faq-icon"><i class="fa-solid fa-plus"></i></div>
-                    </div>
-                    <div class="faq-answer">
-                        <div class="faq-answer-inner">Yes! All content — posts, reels, graphics, captions — created for
-                            your brand is 100% yours. You have full rights to use, repurpose, or share it across any
-                            platform.</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- ===== CTA ===== -->
-    <section class="cta-section" id="contact">
-        <div class="container">
-            <div class="cta-inner reveal">
-                <div class="section-tag"><i class="fa-solid fa-paper-plane"></i> Let's Connect</div>
-                <h2>Ready to Grow?<br><span class="text-lime">Let's Talk.</span></h2>
-                <p>Whether you need a social media overhaul or a strategic growth partner, we're here to help your brand
-                    win.</p>
-                <div class="cta-btns">
-                    <a href="https://wa.me/919724970993" class="btn-glow"><i class="fa-brands fa-whatsapp"></i> Chat on
-                        WhatsApp</a>
-                    <a href="mailto:postifystudio1008@gmail.com" class="btn-ghost"><i class="fa-solid fa-envelope"></i>
-                        Send an Email</a>
+                <!-- Micro-quote Proof right at Pricing Decision Point -->
+                <!-- <figure class="pricing-proof-quote reveal">
+                    <div class="ppq-avatar">E</div>
+                    <div>
+                        <blockquote>&ldquo;Spent thousands on other agencies with zero ROI. Postify changed everything.&rdquo;</blockquote>
+                        <figcaption><strong>Egg World</strong> &middot; Food Brand, Ahmedabad &middot; 2 viral reels in month one</figcaption>
+                    </div>
+                </figure> -->
+
+                <!-- Duration Toggle -->
+                <div class="duration-toggle-wrap reveal">
+                    <div class="duration-toggle" id="durationToggle" role="tablist" aria-label="Billing duration">
+                        <button type="button" class="dur-option active" data-dur="monthly" role="tab">Monthly</button>
+                        <button type="button" class="dur-option" data-dur="3mo" role="tab">3 Months</button>
+                        <button type="button" class="dur-option" data-dur="6mo" role="tab">6 Months</button>
+                        <div class="dur-slider" id="durSlider" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <p class="duration-sub" id="durationSub">Flexible monthly plans. Cancel anytime.</p>
+
+                <!-- Core Plans -->
+                <div class="pricing-grid">
+                    <!-- Starter -->
+                    <article class="pricing-card reveal reveal-d1" id="planStarter">
+                        <div class="pc-head">
+                            <span class="pc-tier">Starter</span>
+                            <p class="pc-desc">For startups &amp; local businesses wanting consistent online presence.
+                            </p>
+                        </div>
+                        <div class="price-block">
+                            <div class="price-original dur-hide" id="starterOriginal"></div>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="price-num" id="starterPrice">3,000</span>
+                                <span class="price-period">/month</span>
+                            </div>
+                            <div class="savings-badge dur-hide" id="starterSavings"></div>
+                            <div class="price-total dur-hide" id="starterTotal"></div>
+                        </div>
+                        <div class="duration-bonus dur-hide" id="starterBonus"></div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> 4-5 High-Quality Posters</li>
+                            <li><i class="fa-solid fa-check"></i> 3-4 Reels</li>
+                            <li><i class="fa-solid fa-check"></i> Basic Instagram Profile Optimization</li>
+                            <li><i class="fa-solid fa-check"></i> Hashtags + Captions</li>
+                            <li><i class="fa-solid fa-check"></i> 1 Platform (Instagram)</li>
+                        </ul>
+                        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'm%20interested%20in%20the%20Starter%20Plan%20(Monthly%20-%20%E2%82%B93,000%2Fmonth)"
+                            class="btn btn-outline-ink btn-block" id="btnSelectStarter" target="_blank" rel="noopener"
+                            data-track="pricing_plan_select" data-plan="Starter">Select Starter</a>
+                    </article>
+
+                    <!-- Builder (Most Popular) -->
+                    <article class="pricing-card pricing-popular reveal reveal-d2" id="planBuilder">
+                        <div class="pop-badge"><i class="fa-solid fa-fire"></i> Most Popular</div>
+                        <div class="pc-head">
+                            <span class="pc-tier">Builder</span>
+                            <p class="pc-desc">For growing brands that want to stand out and dominate their niche.</p>
+                        </div>
+                        <div class="price-block">
+                            <div class="price-original dur-hide" id="builderOriginal"></div>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="price-num" id="builderPrice">8,000</span>
+                                <span class="price-period">/month</span>
+                            </div>
+                            <div class="savings-badge dur-hide" id="builderSavings"></div>
+                            <div class="price-total dur-hide" id="builderTotal"></div>
+                        </div>
+                        <div class="duration-bonus dur-hide" id="builderBonus"></div>
+                        <div class="includes-note">Everything in Starter, plus:</div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> 5 Premium Posters / Carousels</li>
+                            <li><i class="fa-solid fa-check"></i> 6-8 Trending Reels</li>
+                            <li><i class="fa-solid fa-check"></i> SEO Optimized Captions</li>
+                            <li><i class="fa-solid fa-check"></i> 2 Platforms (Instagram + Facebook)</li>
+                            <li><i class="fa-solid fa-check"></i> Market Trend Research</li>
+                            <li class="highlight-feature"><i class="fa-solid fa-star"></i> 1 Cinematic Shoot / 2 Extra
+                                Reels</li>
+                        </ul>
+                        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'm%20interested%20in%20the%20Builder%20Plan%20(Monthly%20-%20%E2%82%B98,000%2Fmonth)"
+                            class="btn btn-coral btn-block" id="btnSelectBuilder" target="_blank" rel="noopener"
+                            data-track="pricing_plan_select" data-plan="Builder">Select Builder</a>
+                    </article>
+
+                    <!-- Dominator -->
+                    <article class="pricing-card pricing-premium reveal reveal-d3" id="planDominator">
+                        <div class="pop-badge badge-cobalt"><i class="fa-solid fa-crown"></i> Full Scale</div>
+                        <div class="pc-head">
+                            <span class="pc-tier">Dominator</span>
+                            <p class="pc-desc">For serious brands ready to own their industry &amp; maximize leads.</p>
+                        </div>
+                        <div class="price-block">
+                            <div class="price-original dur-hide" id="dominatorOriginal"></div>
+                            <div class="price">
+                                <span class="currency">₹</span><span class="price-num" id="dominatorPrice">12,000</span>
+                                <span class="price-period">/month</span>
+                            </div>
+                            <div class="savings-badge savings-amber dur-hide" id="dominatorSavings"></div>
+                            <div class="price-total dur-hide" id="dominatorTotal"></div>
+                        </div>
+                        <div class="duration-bonus bonus-amber dur-hide" id="dominatorBonus"></div>
+                        <div class="includes-note">Everything in Builder, plus:</div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i> 6-7 Posts (Carousel + Infographics)</li>
+                            <li><i class="fa-solid fa-check"></i> 10-12 High-Production Reels</li>
+                            <li class="highlight-feature"><i class="fa-solid fa-star"></i> 2 Cinematic Shoots or 3 Extra
+                                Reels</li>
+                            <li class="highlight-feature"><i class="fa-solid fa-star"></i> Business Consulting Included
+                            </li>
+                            <li><i class="fa-solid fa-check"></i> 3 Platforms (Insta + FB + Google)</li>
+                            <li><i class="fa-solid fa-check"></i> Ads Management</li>
+                            <li><i class="fa-solid fa-check"></i> Competitor Analysis</li>
+                            <li><i class="fa-solid fa-check"></i> Market Trends &amp; Growth Strategy</li>
+                            <li><i class="fa-solid fa-check"></i> Priority Support</li>
+                        </ul>
+                        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'm%20interested%20in%20the%20Dominator%20Plan%20(Monthly%20-%20%E2%82%B912,000%2Fmonth)"
+                            class="btn btn-ink btn-block" id="btnSelectDominator" target="_blank" rel="noopener"
+                            data-track="pricing_plan_select" data-plan="Dominator">Select Dominator</a>
+                    </article>
+                </div>
+
+                <!-- Trust Strip -->
+                <div class="trust-strip reveal">
+                    <div class="trust-item"><i class="fa-solid fa-palette"></i> 100% Custom Content</div>
+                    <div class="trust-item"><i class="fa-solid fa-receipt"></i> Meta Ad Spend Paid Directly</div>
+                    <div class="trust-item"><i class="fa-solid fa-rocket"></i> Commit Longer, Save More</div>
+                    <div class="trust-item"><i class="fa-solid fa-headset"></i> Dedicated Team Support</div>
+                </div>
+
+                <p class="pricing-note reveal">
+                    Not sure which plan fits your goals?
+                    <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20help%20me%20pick%20the%20right%20plan."
+                        target="_blank" rel="noopener" data-track="whatsapp" data-track-label="pricing_note">Let's have
+                        a quick chat <i class="fa-solid fa-arrow-right"></i></a>
+                </p>
+            </div>
+        </section>
+
+        <!-- ===== FAQ ===== -->
+        <section class="faq-section" id="faq">
+            <div class="container faq-layout">
+                <div class="faq-intro reveal">
+                    <span class="section-tag"><i class="fa-solid fa-circle-question"></i> FAQ</span>
+                    <h2 class="section-title">Common<br><span class="text-coral">Questions.</span></h2>
+                    <p class="section-sub">Straight answers before you spend a single rupee with us.</p>
+                    <div class="faq-help-card">
+                        <strong>Still unsure about something?</strong>
+                        <p>Send us your Instagram link and ask anything — we reply personally on WhatsApp.</p>
+                        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I%20have%20a%20question."
+                            class="btn btn-ink btn-sm" target="_blank" rel="noopener" data-track="whatsapp"
+                            data-track-label="faq_help_card">
+                            <i class="fa-brands fa-whatsapp"></i> Ask on WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="faq-list">
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>How long before I see results?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Most clients notice clear improvements in reach, content
+                                quality, and engagement within the first 30 days. Consistent inquiries and customer
+                                growth typically build strongly by month 2–3 depending on your industry and starting
+                                point.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Do you work with businesses outside Ahmedabad?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Yes! While we have a strong local presence in Ahmedabad, we
+                                partner with brands across India. All onboarding, shoot direction, and strategy reviews
+                                work seamlessly online.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>What platforms do you manage?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">Starter covers Instagram, Builder covers Instagram + Facebook,
+                                and Dominator covers Instagram, Facebook, and Google My Business.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>What's included in Business Consulting?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">We help position your business differently from competitors
+                                with practical strategies that bring real inquiries — including competitor breakdowns,
+                                offer framing, differentiation roadmaps, and 1-on-1 strategy calls.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>How do we communicate during the project?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">We use WhatsApp for quick day-to-day updates and approvals.
+                                Monthly strategy sessions happen via Google Meet or in person for Ahmedabad clients.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Do I have to shoot videos myself or come on camera?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">No, not unless you want to! For plans with cinematic shoots,
+                                our videographers handle filming and lighting on-set. If you're camera-shy, we can
+                                coach you line-by-line until you're comfortable — or build high-performing product,
+                                voiceover, and aesthetic reels without putting you on camera.</div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Is ad spend included in the plan?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">No. Our monthly fee covers strategy, creative production, and
+                                complete ad campaign management. Your actual Meta (Instagram/Facebook) ad budget is paid
+                                directly to Meta from your own account so you have 100% control and zero hidden markups.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="faq-item reveal">
+                        <button type="button" class="faq-question" aria-expanded="false">
+                            <span>Do I own the content you create for my brand?</span>
+                            <span class="faq-icon"><i class="fa-solid fa-plus"></i></span>
+                        </button>
+                        <div class="faq-answer">
+                            <div class="faq-answer-inner">100% yes. Every reel, graphic, poster, and caption created
+                                for your brand belongs completely to you to reuse or share anywhere.</div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- ===== OFFICE LOCATION & GOOGLE MAP ===== -->
+        <section class="location-section" id="location">
+            <div class="container">
+                <div class="location-card reveal">
+                    <div class="location-info">
+                        <span class="section-tag"><i class="fa-solid fa-location-dot"></i> Visit Our Office</span>
+                        <h2 class="section-title">Meet us in <span class="text-coral">Nikol, Ahmedabad.</span></h2>
+                        <p class="location-address" id="officeAddress">
+                            315, Rhythm Plaza, Amar Jawan Circle,<br>
+                            Nikol, Ahmedabad, Gujarat 382350
+                        </p>
+                        <p class="location-hours"><i class="fa-regular fa-clock"></i> Mon–Sat &middot; 10:00 AM – 7:00
+                            PM &middot; Typical reply under 1 hour</p>
+                        <div class="location-actions">
+                            <a href="https://www.google.com/maps/search/?api=1&query=315+Rhythm+Plaza+Amar+Jawan+Circle+Nikol+Ahmedabad+382350"
+                                class="btn btn-coral btn-sm" target="_blank" rel="noopener" data-track="maps"
+                                data-track-label="location_card">
+                                <i class="fa-solid fa-diamond-turn-right"></i> Open in Google Maps
+                            </a>
+                            <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'd%20like%20to%20schedule%20an%20office%20visit%20or%20quick%20call."
+                                class="btn btn-ink btn-sm" target="_blank" rel="noopener" data-track="whatsapp"
+                                data-track-label="location_visit_call">
+                                <i class="fa-brands fa-whatsapp"></i> Ask for a Visit / Call
+                            </a>
+                            <button type="button" class="btn btn-outline-ink btn-sm" id="copyAddressBtn">
+                                <i class="fa-regular fa-copy"></i> Copy Address
+                            </button>
+                        </div>
+                        <div class="location-meta">
+                            <a href="tel:+919724970993" data-track="phone" data-track-label="location_card"><i
+                                    class="fa-solid fa-phone"></i> +91 97249 70993</a>
+                            <a href="mailto:info@postifymarketing.in" data-track="email"
+                                data-track-label="location_card"><i class="fa-solid fa-envelope"></i>
+                                info@postifymarketing.in</a>
+                        </div>
+                    </div>
+
+                    <div class="location-map-wrap">
+                        <iframe title="Postify Marketing Office — 315 Rhythm Plaza, Amar Jawan Circle, Nikol, Ahmedabad"
+                            src="https://maps.google.com/maps?q=315+Rhythm+Plaza,+Amar+Jawan+Circle,+Nikol,+Ahmedabad,+382350&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+                        <a href="https://www.google.com/maps/search/?api=1&query=315+Rhythm+Plaza+Amar+Jawan+Circle+Nikol+Ahmedabad+382350"
+                            class="map-tap-pill" target="_blank" rel="noopener" data-track="maps"
+                            data-track-label="map_overlay">
+                            <i class="fa-solid fa-location-arrow"></i> Tap for Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== FINAL CTA + COMPACT INQUIRY BUILDER ===== -->
+        <section class="cta-section" id="contact">
+            <div class="parallax-orb p-orb-cta" data-parallax="0.14" aria-hidden="true"></div>
+            <div class="container">
+                <div class="cta-card spotlight-card reveal">
+                    <div class="cta-glow cta-glow-1" aria-hidden="true"></div>
+                    <div class="cta-glow cta-glow-2" aria-hidden="true"></div>
+
+                    <div class="cta-grid">
+                        <div class="cta-copy-col">
+                            <span class="section-tag tag-dark"><i class="fa-solid fa-paper-plane"></i> Let's
+                                Connect</span>
+                            <h2>Ready to stop being<br><span class="text-coral">ignored online?</span></h2>
+                            <p>Fill in 4 quick details to send a clean inquiry straight to WhatsApp — no back-and-forth,
+                                no pushy sales pitch.</p>
+                            <p class="cta-hours"><i class="fa-regular fa-clock"></i> Mon–Sat &middot; 10:00 AM – 7:00 PM
+                                &middot; Typical reply under 1 hour</p>
+
+                            <div class="cta-quick-links">
+                                <a href="mailto:info@postifymarketing.in" class="cta-mini-link" data-track="email"
+                                    data-track-label="final_cta">
+                                    <i class="fa-solid fa-envelope"></i> info@postifymarketing.in
+                                </a>
+                                <a href="tel:+919724970993" class="cta-mini-link" data-track="phone"
+                                    data-track-label="final_cta">
+                                    <i class="fa-solid fa-phone"></i> +91 97249 70993
+                                </a>
+                            </div>
+                        </div>
+
+                        <form class="inquiry-form" id="inquiryForm" novalidate>
+                            <div class="if-head">
+                                <strong>Quick Inquiry Builder</strong>
+                                <span>Sends pre-filled message in 1 tap</span>
+                            </div>
+
+                            <div class="if-row">
+                                <label class="if-field">
+                                    <span>Your Name</span>
+                                    <input type="text" id="inqName" placeholder="e.g. Rohan Patel" required
+                                        autocomplete="name">
+                                </label>
+                                <label class="if-field">
+                                    <span>City</span>
+                                    <input type="text" id="inqCity" placeholder="e.g. Ahmedabad"
+                                        autocomplete="address-level2">
+                                </label>
+                            </div>
+
+                            <label class="if-field">
+                                <span>Business / Instagram Handle</span>
+                                <input type="text" id="inqHandle" placeholder="e.g. @yourbrand or Salon name" required>
+                            </label>
+
+                            <label class="if-field">
+                                <span>Main Goal / Plan</span>
+                                <select id="inqGoal">
+                                    <option value="Builder Plan (₹8,000/mo — Faster growth & shoots)">Builder Plan —
+                                        Faster growth &amp; shoots (₹8,000/mo)</option>
+                                    <option value="Starter Plan (₹3,000/mo — Consistent presence)">Starter Plan —
+                                        Consistent presence (₹3,000/mo)</option>
+                                    <option value="Dominator Plan (₹12,000/mo — Full-scale leads & ads)">Dominator Plan
+                                        — Full-scale leads &amp; ads (₹12,000/mo)</option>
+                                    <option value="Not sure yet — help me choose a plan">Not sure yet — help me choose a
+                                        plan</option>
+                                    <option value="Viral Reels & Content Overhaul">Viral Reels &amp; Content Overhaul
+                                    </option>
+                                    <option value="Meta Ads & Customer Inquiries">Meta Ads &amp; Customer Inquiries
+                                    </option>
+                                </select>
+                            </label>
+
+                            <p class="if-error" id="inqError" role="alert"></p>
+
+                            <div class="if-actions">
+                                <button type="submit" class="btn btn-coral btn-block">
+                                    <i class="fa-brands fa-whatsapp"></i> Send Inquiry on WhatsApp
+                                </button>
+                                <button type="button" class="btn btn-outline-light btn-block" id="inqEmailBtn">
+                                    <i class="fa-solid fa-envelope"></i> Email Us Instead
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
 
     <!-- ===== FOOTER ===== -->
     <footer class="footer">
         <div class="container">
             <div class="footer-grid">
                 <div class="footer-brand">
-                    <div style="display:flex;align-items:center;gap:12px;">
-                        <img src="postify-logo.png" alt="Postify" style="width:38px;height:38px;border-radius:12px;">
-                        <span style="font-family:'Outfit',sans-serif;font-weight:800;font-size:1.1rem;">POSTIFY
-                            STUDIO</span>
-                    </div>
-                    <p>A results-driven social media & business consulting agency helping brands grow with strategy,
-                        content, and data.</p>
+                    <a href="#hero" class="footer-logo-row">
+                        <img src="postify-logo.png" alt="Postify Marketing">
+                        <span>POSTIFY <em>MARKETING</em></span>
+                    </a>
+                    <p>A results-focused social media &amp; growth marketing agency helping brands earn real visibility,
+                        viral momentum, and consistent customers.</p>
                     <div class="footer-socials">
-                        <a href="https://instagram.com/postify.studioo" aria-label="Instagram"><i
+                        <a href="https://instagram.com/postify.studioo" target="_blank" rel="noopener"
+                            aria-label="Instagram" data-track="instagram" data-track-label="footer_icon"><i
                                 class="fa-brands fa-instagram"></i></a>
-                        <a href="mailto:postifystudio1008@gmail.com" aria-label="Email"><i
-                                class="fa-solid fa-envelope"></i></a>
-                        <a href="tel:+919724970993" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+                        <a href="mailto:info@postifymarketing.in" aria-label="Email Postify Marketing"
+                            data-track="email" data-track-label="footer_icon"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="tel:+919724970993" aria-label="Call Postify Marketing" data-track="phone"
+                            data-track-label="footer_icon"><i class="fa-solid fa-phone"></i></a>
+                        <a href="https://wa.me/919724970993" target="_blank" rel="noopener" aria-label="WhatsApp"
+                            data-track="whatsapp" data-track-label="footer_icon"><i
+                                class="fa-brands fa-whatsapp"></i></a>
                     </div>
                 </div>
+
                 <div class="footer-col">
-                    <h4>Quick Links</h4>
+                    <h4>Explore</h4>
                     <ul>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#portfolio">Our Work</a></li>
-                        <li><a href="#testimonials">Testimonials</a></li>
+                        <!-- Uncomment when #results and #team sections are live -->
+                        <!-- <li><a href="#results">Before &amp; After</a></li> -->
+                        <li><a href="#services">What We Fix</a></li>
+                        <li><a href="#process">Our Process</a></li>
+                        <!-- <li><a href="#team">Our Team</a></li> -->
+                        <li><a href="#testimonials">Client Reviews</a></li>
                         <li><a href="#pricing">Pricing</a></li>
-                        <li><a href="#faq">FAQ</a></li>
                     </ul>
                 </div>
+
                 <div class="footer-col">
                     <h4>Services</h4>
                     <ul>
                         <li><a href="#pricing">Social Media Management</a></li>
+                        <li><a href="#pricing">Reels &amp; Video Strategy</a></li>
+                        <li><a href="#pricing">Meta Ads Management</a></li>
                         <li><a href="#pricing">Business Consulting</a></li>
-                        <li><a href="#pricing">Content Creation</a></li>
-                        <li><a href="#pricing">Brand Strategy</a></li>
                     </ul>
                 </div>
+
                 <div class="footer-col">
                     <h4>Contact</h4>
                     <ul>
-                        <li><a href="mailto:postifystudio1008@gmail.com">postifystudio1008@gmail.com</a></li>
-                        <li><a href="tel:+919724970993">+91 97249 70993</a></li>
-                        <li><a href="https://wa.me/919724970993">WhatsApp Us</a></li>
+                        <li><a href="mailto:info@postifymarketing.in" data-track="email"
+                                data-track-label="footer_link">info@postifymarketing.in</a></li>
+                        <li><a href="tel:+919724970993" data-track="phone" data-track-label="footer_link">+91 97249
+                                70993</a></li>
+                        <li><a href="https://wa.me/919724970993" target="_blank" rel="noopener" data-track="whatsapp"
+                                data-track-label="footer_link">WhatsApp Us</a></li>
+                        <li><a href="https://instagram.com/postify.studioo" target="_blank" rel="noopener"
+                                data-track="instagram" data-track-label="footer_link">@postify.studioo</a></li>
+                        <li><a href="https://www.google.com/maps/search/?api=1&query=315+Rhythm+Plaza+Amar+Jawan+Circle+Nikol+Ahmedabad+382350"
+                                target="_blank" rel="noopener" data-track="maps" data-track-label="footer_link">315,
+                                Rhythm Plaza, Amar Jawan Circle, Nikol, Ahmedabad 382350</a></li>
                     </ul>
                 </div>
             </div>
+
             <div class="footer-bottom">
-                <p>© 2026 Postify Studio. All rights reserved.</p>
+                <p>&copy; 2026 Postify Marketing. All rights reserved.</p>
+                <p class="footer-loc">Ahmedabad, India &middot; Working with brands nationwide</p>
             </div>
         </div>
     </footer>
 
-    <!-- ===== REEL VIEWER (Full-screen overlay) ===== -->
-    <div class="reel-viewer" id="reelViewer">
-        <div class="reel-topbar">
-            <button class="reel-back" id="reelBack" aria-label="Go back">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
-                    <path d="M19 12H5M12 19l-7-7 7-7" />
-                </svg>
-            </button>
-            <div class="reel-category-pill" id="reelCategoryPill">Category</div>
-            <div class="reel-counter" id="reelCounter">1/5</div>
-        </div>
-        <div class="category-switcher" id="categorySwitcher"></div>
-        <button class="reel-mute" id="reelMute" aria-label="Toggle sound">
-            <svg class="mute-icon-off" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2">
-                <path d="M11 5L6 9H2v6h4l5 4V5z" />
-                <line x1="23" y1="9" x2="17" y2="15" />
-                <line x1="17" y1="9" x2="23" y2="15" />
-            </svg>
-            <svg class="mute-icon-on" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                stroke-width="2" style="display:none">
-                <path d="M11 5L6 9H2v6h4l5 4V5z" />
-                <path d="M19.07 4.93a10 10 0 010 14.14" />
-                <path d="M15.54 8.46a5 5 0 010 7.07" />
-            </svg>
-        </button>
-        <div class="reel-snap" id="reelSnap"></div>
-        <div class="reel-progress" id="reelProgress"></div>
-        <div class="reel-tap-overlay" id="reelTapOverlay">
-            <div class="play-pause-icon" id="playPauseIcon">
-                <svg width="60" height="60" viewBox="0 0 24 24" fill="white">
-                    <polygon points="5,3 19,12 5,21" />
-                </svg>
-            </div>
-        </div>
+    <!-- ===== FLOATING DESKTOP WHATSAPP PILL ===== -->
+    <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'd%20like%20to%20inquire%20about%20growing%20my%20brand."
+        class="wa-float-pill" id="waFloatPill" target="_blank" rel="noopener" data-track="whatsapp"
+        data-track-label="floating_desktop_pill" aria-label="Chat with Postify Marketing on WhatsApp">
+        <span class="wa-float-dot" aria-hidden="true"></span>
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Chat on WhatsApp</span>
+    </a>
+
+    <!-- ===== STICKY MOBILE BOTTOM ACTION BAR ===== -->
+    <div class="mobile-sticky-bar" id="mobileStickyBar" aria-label="Quick contact actions">
+        <a href="tel:+919724970993" class="msb-btn" data-track="phone" data-track-label="mobile_sticky_bar">
+            <i class="fa-solid fa-phone"></i>
+            <span>Call</span>
+        </a>
+        <a href="https://wa.me/919724970993?text=Hi%20Postify%20Marketing,%20I'd%20like%20to%20discuss%20growing%20my%20brand."
+            class="msb-btn msb-primary" target="_blank" rel="noopener" data-track="whatsapp"
+            data-track-label="mobile_sticky_bar">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span>WhatsApp</span>
+        </a>
+        <a href="#pricing" class="msb-btn">
+            <i class="fa-solid fa-tags"></i>
+            <span>Plans</span>
+        </a>
     </div>
 
-    <script src="app.js"></script>
     <script src="master.js"></script>
 </body>
 
